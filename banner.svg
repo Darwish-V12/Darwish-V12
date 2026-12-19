@@ -98,8 +98,8 @@
 <rect x="492" y="248" width="195" height="40" rx="20" fill="#1E3A6E" stroke="#60A5FA" stroke-width="1.5"/>
 <text x="589" y="274" font-size="21" font-weight="600" fill="#BFDAFE" text-anchor="middle">Data Science</text>
 <rect x="701" y="248" width="71" height="40" rx="20" fill="#1E3A6E" stroke="#60A5FA" stroke-width="1.5"/>
-<text x="736" y="274" font-size="21" font-weight="600" fill="#BFDAFE" text-anchor="middle">C++</text>
+<text x="736" y="274" font-size="21" font-weight="600" fill="#BFDAFE" text-anchor="middle"> DL </text>
 <rect x="786" y="248" width="98" height="40" rx="20" fill="#1E3A6E" stroke="#60A5FA" stroke-width="1.5"/>
-<text x="835" y="274" font-size="21" font-weight="600" fill="#BFDAFE" text-anchor="middle">ESP32</text>
+<text x="835" y="274" font-size="21" font-weight="600" fill="#BFDAFE" text-anchor="middle">C++</text>
 <text x="70" y="330" font-size="17" fill="#8FA3C8">Building intelligent software &#183; Data Science &#183; IoT &#183; C++</text>
 </svg>
