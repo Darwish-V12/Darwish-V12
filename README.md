@@ -80,8 +80,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Darwish-V12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darwish-V12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="42%" alt="Top languages">
+  <img src="https://streak-stats.demolab.com?user=Darwish-V12&background=0D1117&border=30363D&borderRadius=10&ring=58A6FF&fire=F59E0B&currStreakLabel=F59E0B&sideLabels=9198A1&dates=9198A1&currStreakNum=FFFFFF&sideNums=FFFFFF" width="44%" alt="Streak stats">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Darwish-V12&bg_color=0d1117&color=9198a1&line=58a6ff&point=f59e0b&area=true&hide_border=true&custom_title=Contribution%20Activity" width="52%" alt="Contribution graph">
 </p>
 
 ## 📫 Reach Me
