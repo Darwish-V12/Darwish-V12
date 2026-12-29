@@ -6,12 +6,12 @@
   <a href="#-featured-projects"><img src="whoami.svg" width="760" alt="$ whoami"></a>
 </p>
 
-##  About Me
+## 🧠 About Me
 
--  **AI Developer** and **Founder of Neurix** — building intelligent software solutions from idea to deployment.
--  **Currently deep in Machine Learning**: supervised models, gradient boosting, feature engineering and model evaluation — my latest team project predicts order profitability with a **Gradient Boosting regressor (Test R² = 0.963)**.
--  **Python & Data Science** is my daily toolbox: `pandas` · `scikit-learn` · `matplotlib` — I turn raw data into decisions and dashboards.
--  I also write serious C++ — an OOP Tic-Tac-Toe with an **unbeatable Minimax AI**.
+- 🤖 **AI Developer** and **Founder of Neurix** — building intelligent software solutions from idea to deployment.
+- 🎯 **Currently deep in Machine Learning**: supervised models, gradient boosting, feature engineering and model evaluation — my latest team project predicts order profitability with a **Gradient Boosting regressor (Test R² = 0.963)**.
+- 🐍 **Python & Data Science** is my daily toolbox: `pandas` · `scikit-learn` · `matplotlib` — I turn raw data into decisions and dashboards.
+- 👾 I also write serious C++ — an OOP Tic-Tac-Toe with an **unbeatable Minimax AI**.
 
 ## 🛠️ Tech Stack
 
@@ -77,6 +77,12 @@
   </a>
 </p>
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Darwish-V12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darwish-V12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="42%" alt="Top languages">
+</p>
 
 ## 📫 Reach Me
 
