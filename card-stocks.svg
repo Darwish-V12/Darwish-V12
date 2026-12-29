@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <clipPath id="st-r"><rect width="840" height="190" rx="14"/></clipPath>
+    <linearGradient id="st-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7B72" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF7B72" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#st-r)">
+    <rect width="840" height="190" fill="#0F1721"/>
+    <rect width="5" height="190" fill="#FF7B72"/>
+  </g>
+  <rect width="839" height="189" x="0.5" y="0.5" rx="14" fill="none" stroke="#30363D"/>
+
+  <!-- sparkline, right half -->
+  <g>
+    <line x1="470" y1="150" x2="782" y2="150" stroke="#21262D" stroke-width="1"/>
+    <line x1="470" y1="110" x2="782" y2="110" stroke="#21262D" stroke-width="1" stroke-dasharray="2 5"/>
+    <line x1="470" y1="70"  x2="782" y2="70"  stroke="#21262D" stroke-width="1" stroke-dasharray="2 5"/>
+    <path d="M 470 138 L 510 128 L 550 134 L 590 108 L 630 116 L 670 88 L 710 96 L 750 66 L 778 54 L 778 150 L 470 150 Z"
+          fill="url(#st-fill)" stroke="none"/>
+    <path d="M 470 138 L 510 128 L 550 134 L 590 108 L 630 116 L 670 88 L 710 96 L 750 66 L 778 54"
+          fill="none" stroke="#FF7B72" stroke-width="2.4" stroke-linecap="round"/>
+    <g fill="#FF7B72">
+      <circle cx="510" cy="128" r="2.6"/><circle cx="590" cy="108" r="2.6"/>
+      <circle cx="670" cy="88" r="2.6"/><circle cx="750" cy="66" r="2.6"/>
+    </g>
+    <circle cx="778" cy="54" r="3.6" fill="#FF7B72"/>
+  </g>
+
+  <text x="26" y="48" font-size="19" font-weight="700" fill="#FFFFFF">Tech Stocks Dashboard</text>
+  <text x="814" y="48" text-anchor="end" font-size="16" fill="#4D5B66">↗</text>
+
+  <text x="26" y="84" font-size="13" fill="#9AA7B3">Interactive dashboard to track, visualize &amp; analyze the performance of major tech stocks.</text>
+  <text x="26" y="112" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#FF7B72">Streamlit app · IEEE graduation project</text>
+
+  <g font-size="11" fill="#8B949E">
+    <rect x="26"  y="144" width="57" height="24" rx="12" fill="none" stroke="#30363D"/>
+    <text x="54.5"  y="160" text-anchor="middle">Python</text>
+    <rect x="93"  y="144" width="75" height="24" rx="12" fill="#FF7B72" fill-opacity="0.08" stroke="#30363D"/>
+    <text x="130.5" y="160" text-anchor="middle">Streamlit</text>
+    <rect x="178" y="144" width="134" height="24" rx="12" fill="none" stroke="#30363D"/>
+    <text x="245"  y="160" text-anchor="middle">Financial analytics</text>
+  </g>
+</svg>

@@ -1,27 +1,108 @@
-<img src="banner.svg" alt="Mustafa Darwish: machine learning and deep learning" width="100%">
+<p align="center">
+  <img src="banner.svg" alt="Mustafa Darwish — AI Developer & Machine Learning" width="100%">
+</p>
 
-I’m Mustafa. I build things with Python and machine learning, and I’m the founder of **Neurix**.
+<p align="center">
+  <a href="#-featured-projects"><img src="whoami.svg" width="760" alt="$ whoami"></a>
+</p>
 
-Right now my focus is **machine learning and deep learning**. I like turning messy data into answers people can act on.
+## 🧠 About Me
 
-### Things I’ve built
+- 🤖 **AI Developer** and **Founder of Neurix** — building intelligent software solutions from idea to deployment.
+- 🎯 **Currently deep in Machine Learning**: supervised models, gradient boosting, feature engineering and model evaluation — my latest team project predicts order profitability with a **Gradient Boosting regressor (Test R² = 0.963)**.
+- 🐍 **Python & Data Science** is my daily toolbox: `pandas` · `scikit-learn` · `matplotlib` — I turn raw data into decisions and dashboards.
+- 👾 I also write serious C++ — an OOP Tic-Tac-Toe with an **unbeatable Minimax AI**.
 
-**[Superstore EDA](https://github.com/Darwish-V12/superstore-eda)**  
-Seven business questions about who makes money, who loses it, and what discounts do to profit.
+## 🛠️ Tech Stack
 
-**[Profit margin regression](https://github.com/Darwish-V12/gradient-zero-superstore-regression)** · team project with Gradient Zero  
-From a naive baseline up to gradient boosting (test R² = 0.963).
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+</p>
 
-**[Tech Stocks Dashboard](https://github.com/Darwish-V12/Tech-Stocks-Dashboard)** · team project, IEEE graduation  
-A Streamlit app for exploring how major tech stocks performed.
+**Data & Machine Learning**
+<p>
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Gradient%20Boosting-3E7C59?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Gradient Boosting">
+  <img src="https://img.shields.io/badge/matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="matplotlib">
+  <img src="https://img.shields.io/badge/seaborn-4C72B0?style=for-the-badge&logo=seaborn&logoColor=white" alt="seaborn">
+</p>
 
-**[Tic-Tac-Toe in C++](https://github.com/Darwish-V12/TicTacToe-CPP)** · team lead  
-An OOP game whose hard mode uses Minimax and can’t be beaten. Try it.
+**Tools**
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+</p>
 
-### What I use
+## 🚀 Featured Projects
 
-Python, pandas, NumPy, scikit-learn, matplotlib and seaborn for data. C++ when I want to build from the ground up.
+<p align="center">
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Darwish-V12/GDZero">
+        <img src="card-gdzero.svg" width="100%" alt="GDZero — motion sensing through walls with Wi-Fi">
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Darwish-V12/gradient-zero-superstore-regression">
+        <img src="card-regression.svg" width="100%" alt="Profit-Margin Regression — Test R² 0.963">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/Darwish-V12/TicTacToe-CPP">
+        <img src="card-tictactoe.svg" width="100%" alt="Tic-Tac-Toe Winter Edition — unbeatable Minimax AI">
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/Darwish-V12/superstore-eda">
+        <img src="card-eda.svg" width="100%" alt="Superstore EDA — 7 business questions answered">
+      </a>
+    </td>
+  </tr>
+</table>
+</p>
 
-### Say hello
+<p align="center">
+  <a href="https://github.com/Darwish-V12/Tech-Stocks-Dashboard">
+    <img src="card-stocks.svg" width="100%" alt="Tech Stocks Dashboard — Streamlit analytics app">
+  </a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/mustafa-ali-darwish-79b3a63a5/) · [momofrnsa@gmail.com](mailto:momofrnsa@gmail.com)
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Darwish-V12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Darwish-V12&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="42%" alt="Top languages">
+</p>
+
+## 📫 Reach Me
+
+<p>
+  <a href="https://www.linkedin.com/in/mustafa-ali-darwish-79b3a63a5/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:momofrnsa@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/Darwish-V12">
+    <img src="https://img.shields.io/badge/GitHub-Darwish--V12-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Darwish-V12&color=58a6ff&style=flat-square&label=Profile+Views" alt="Profile views">
+</p>
+<p align="center">
+  <b>⭐ If a project catches your eye, a star means a lot — feedback is always welcome!</b>
+</p>

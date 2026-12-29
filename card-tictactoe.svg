@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <clipPath id="tt-r"><rect width="420" height="190" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#tt-r)">
+    <rect width="420" height="190" fill="#0F1721"/>
+    <rect width="5" height="190" fill="#58A6FF"/>
+  </g>
+  <rect width="419" height="189" x="0.5" y="0.5" rx="14" fill="none" stroke="#30363D"/>
+
+  <!-- icon: mini tic-tac-toe grid -->
+  <g stroke="#4D5B66" stroke-width="1.7" stroke-linecap="round">
+    <line x1="33.3" y1="26" x2="33.3" y2="54"/>
+    <line x1="42.7" y1="26" x2="42.7" y2="54"/>
+    <line x1="24" y1="35.3" x2="52" y2="35.3"/>
+    <line x1="24" y1="44.7" x2="52" y2="44.7"/>
+  </g>
+  <g stroke="#58A6FF" stroke-width="2" stroke-linecap="round">
+    <line x1="26" y1="28" x2="31.3" y2="33.3"/>
+    <line x1="31.3" y1="28" x2="26" y2="33.3"/>
+    <circle cx="47.3" cy="40" r="3.4" fill="none"/>
+    <line x1="45.3" y1="48.3" x2="49.3" y2="51.7"/>
+    <line x1="49.3" y1="48.3" x2="45.3" y2="51.7"/>
+  </g>
+  <text x="398" y="48" text-anchor="end" font-size="16" fill="#4D5B66">↗</text>
+
+  <text x="64" y="48" font-size="19" font-weight="700" fill="#FFFFFF">Tic-Tac-Toe — Winter Edition</text>
+
+  <text x="26" y="84" font-size="13" fill="#9AA7B3">OOP C++17 game with an unbeatable Minimax AI.</text>
+  <text x="26" y="112" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#58A6FF">9/9 unit tests · 0 external dependencies</text>
+
+  <g font-size="11" fill="#8B949E">
+    <rect x="26"  y="144" width="52" height="24" rx="12" fill="#58A6FF" fill-opacity="0.08" stroke="#30363D"/>
+    <text x="52"   y="160" text-anchor="middle">C++17</text>
+    <rect x="88"  y="144" width="75" height="24" rx="12" fill="none" stroke="#30363D"/>
+    <text x="125.5" y="160" text-anchor="middle">Win32 GUI</text>
+    <rect x="173" y="144" width="81" height="24" rx="12" fill="none" stroke="#30363D"/>
+    <text x="213.5" y="160" text-anchor="middle">Minimax AI</text>
+  </g>
+</svg>

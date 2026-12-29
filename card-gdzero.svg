@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <clipPath id="gz-r"><rect width="420" height="190" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#gz-r)">
+    <rect width="420" height="190" fill="#0F1721"/>
+    <rect width="5" height="190" fill="#F59E0B"/>
+  </g>
+  <rect width="419" height="189" x="0.5" y="0.5" rx="14" fill="none" stroke="#30363D"/>
+
+  <!-- icon: signal passing through a wall -->
+  <g stroke="#F59E0B" fill="none" stroke-linecap="round">
+    <path d="M 29.5 42.5 A 9 9 0 0 1 42.5 42.5" stroke-width="2.4"/>
+    <path d="M 24.5 37.5 A 16 16 0 0 1 47.5 37.5" stroke-width="2.4" stroke-opacity="0.55"/>
+  </g>
+  <circle cx="36" cy="47" r="2.7" fill="#F59E0B"/>
+  <line x1="44" y1="27" x2="44" y2="55" stroke="#4D5B66" stroke-width="1.8" stroke-dasharray="3.5 3.5"/>
+  <text x="398" y="48" text-anchor="end" font-size="16" fill="#4D5B66">↗</text>
+
+  <text x="64" y="48" font-size="19" font-weight="700" fill="#FFFFFF">GDZero</text>
+
+  <text x="26" y="84" font-size="13" fill="#9AA7B3">Sees motion through walls — using Wi-Fi alone.</text>
+  <text x="26" y="112" font-family="SFMono-Regular, Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#F59E0B">Wi-Fi CSI · 0 extra hardware</text>
+
+  <g font-size="11" fill="#8B949E">
+    <rect x="26"  y="144" width="75" height="24" rx="12" fill="#F59E0B" fill-opacity="0.08" stroke="#30363D"/>
+    <text x="63.5"  y="160" text-anchor="middle">Wi-Fi CSI</text>
+    <rect x="111" y="144" width="63" height="24" rx="12" fill="none" stroke="#30363D"/>
+    <text x="142.5" y="160" text-anchor="middle">Sensing</text>
+    <rect x="184" y="144" width="99" height="24" rx="12" fill="none" stroke="#30363D"/>
+    <text x="233.5" y="160" text-anchor="middle">Web installer</text>
+  </g>
+</svg>
