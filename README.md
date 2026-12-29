@@ -8,10 +8,10 @@
 
 ##  About Me
 
--  ****AI Developer**** and **Founder of Neurix** — building intelligent software solutions from idea to deployment.
--  **Currently deep in Machine Learning**: supervised models, gradient boosting, feature engineering and model evaluation — my latest team project predicts order profitability with a **Gradient Boosting regressor (Test R² = 0.963)**.
--  **Python & Data Science** is my daily toolbox: `pandas` · `scikit-learn` · `matplotlib` — I turn raw data into decisions and dashboards.
--  I also write serious C++ — an OOP Tic-Tac-Toe with an **unbeatable Minimax AI**.
+-  ***AI Developer*** and ***Founder of Neurix*** — building intelligent software solutions from idea to deployment.
+-  ***Currently deep in Machine Learning***: supervised models, gradient boosting, feature engineering and model evaluation — my latest team project predicts order profitability with a ***Gradient Boosting regressor (Test R² = 0.963)***.
+-  ***Python & Data Science*** is my daily toolbox: `pandas` · `scikit-learn` · `matplotlib` — I turn raw data into decisions and dashboards.
+-  I also write serious C++ — an OOP Tic-Tac-Toe with an ***unbeatable Minimax AI***.
 
 ## 🛠️ Tech Stack
 
@@ -77,7 +77,7 @@
   </a>
 </p>
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Darwish-V12&background=0D1117&border=30363D&borderRadius=10&ring=58A6FF&fire=F59E0B&currStreakLabel=F59E0B&sideLabels=9198A1&dates=9198A1&currStreakNum=FFFFFF&sideNums=FFFFFF" width="44%" alt="Streak stats">
